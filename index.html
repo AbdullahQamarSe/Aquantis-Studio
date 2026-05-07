@@ -82,7 +82,6 @@
             letter-spacing: 0.01em;
         }
 
-        /* ── LOADING SCREEN ── */
         .loading-screen {
             position: fixed;
             inset: 0;
@@ -111,15 +110,8 @@
             margin-bottom: 1.5rem;
         }
         @keyframes loadPulse {
-            0%,
-            100% {
-                opacity: 0.7;
-                transform: scale(1);
-            }
-            50% {
-                opacity: 1;
-                transform: scale(1.06);
-            }
+            0%, 100% { opacity: 0.7; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.06); }
         }
         .loading-bar-track {
             width: 220px;
@@ -138,18 +130,10 @@
             box-shadow: 0 0 20px rgba(0, 200, 170, 0.6);
         }
         @keyframes loadBar {
-            0% {
-                width: 0%;
-            }
-            50% {
-                width: 70%;
-            }
-            85% {
-                width: 95%;
-            }
-            100% {
-                width: 100%;
-            }
+            0% { width: 0%; }
+            50% { width: 70%; }
+            85% { width: 95%; }
+            100% { width: 100%; }
         }
         .loading-subtitle {
             color: var(--text-muted);
@@ -160,13 +144,8 @@
             animation: fadeInOut 2.2s ease-in-out;
         }
         @keyframes fadeInOut {
-            0%,
-            100% {
-                opacity: 0.4;
-            }
-            50% {
-                opacity: 0.9;
-            }
+            0%, 100% { opacity: 0.4; }
+            50% { opacity: 0.9; }
         }
         .loading-particles {
             position: absolute;
@@ -183,25 +162,12 @@
             opacity: 0;
         }
         @keyframes loadParticleFloat {
-            0% {
-                opacity: 0;
-                transform: translateY(0) scale(0);
-            }
-            30% {
-                opacity: 0.8;
-                transform: translateY(-40px) scale(1);
-            }
-            70% {
-                opacity: 0.3;
-                transform: translateY(-100px) scale(0.6);
-            }
-            100% {
-                opacity: 0;
-                transform: translateY(-160px) scale(0);
-            }
+            0% { opacity: 0; transform: translateY(0) scale(0); }
+            30% { opacity: 0.8; transform: translateY(-40px) scale(1); }
+            70% { opacity: 0.3; transform: translateY(-100px) scale(0.6); }
+            100% { opacity: 0; transform: translateY(-160px) scale(0); }
         }
 
-        /* ── CUSTOM CURSOR TRAIL ── */
         .cursor-trail {
             position: fixed;
             pointer-events: none;
@@ -220,7 +186,6 @@
             opacity: 1;
         }
 
-        /* ── NAVIGATION ── */
         .nav {
             position: fixed;
             top: 0;
@@ -341,7 +306,6 @@
             transform: rotate(-45deg) translate(5px, -5px);
         }
 
-        /* ── HERO ── */
         .hero {
             position: relative;
             min-height: 100vh;
@@ -401,19 +365,10 @@
             background-size: 1440px 200px;
         }
         @keyframes waveFloat {
-            0%,
-            100% {
-                transform: translateX(0) translateY(0);
-            }
-            25% {
-                transform: translateX(3%) translateY(-8px);
-            }
-            50% {
-                transform: translateX(-2%) translateY(4px);
-            }
-            75% {
-                transform: translateX(4%) translateY(-5px);
-            }
+            0%, 100% { transform: translateX(0) translateY(0); }
+            25% { transform: translateX(3%) translateY(-8px); }
+            50% { transform: translateX(-2%) translateY(4px); }
+            75% { transform: translateX(4%) translateY(-5px); }
         }
         .hero-content {
             position: relative;
@@ -515,14 +470,8 @@
             background: rgba(255, 255, 255, 0.08);
         }
         @keyframes heroFadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(36px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
+            from { opacity: 0; transform: translateY(36px); }
+            to { opacity: 1; transform: translateY(0); }
         }
         .hero-scroll-indicator {
             position: absolute;
@@ -547,16 +496,10 @@
             transform: rotate(45deg);
         }
         @keyframes bounceDown {
-            0%,
-            100% {
-                transform: translateX(-50%) translateY(0);
-            }
-            50% {
-                transform: translateX(-50%) translateY(14px);
-            }
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(14px); }
         }
 
-        /* ── SECTION BASE ── */
         .section {
             padding: 6rem 2rem;
             position: relative;
@@ -606,7 +549,6 @@
             box-shadow: var(--glow-teal);
         }
 
-        /* ── ABOUT ── */
         .about-section {
             background: linear-gradient(180deg, #060e1a 0%, #0a1a2e 40%, #0d1f35 100%);
             position: relative;
@@ -740,27 +682,14 @@
             border-color: rgba(0, 200, 170, 0.1);
         }
         @keyframes orbPulse {
-            0%,
-            100% {
-                transform: scale(1);
-                opacity: 0.8;
-            }
-            50% {
-                transform: scale(1.12);
-                opacity: 1;
-            }
+            0%, 100% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.12); opacity: 1; }
         }
         @keyframes orbFloat {
-            0%,
-            100% {
-                transform: translateY(0);
-            }
-            50% {
-                transform: translateY(-20px);
-            }
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
         }
 
-        /* ── FEATURES / SERVICES ── */
         .features-section {
             background: linear-gradient(180deg, #0d1f35 0%, #0a1728 40%, #060e1a 100%);
             position: relative;
@@ -829,7 +758,6 @@
             line-height: 1.7;
         }
 
-        /* ── GAME SHOWCASE ── */
         .games-section {
             background: linear-gradient(180deg, #060e1a 0%, #091520 50%, #0d1f35 100%);
             position: relative;
@@ -959,7 +887,6 @@
             border: 1px solid rgba(255, 255, 255, 0.08);
         }
 
-        /* ── MINI GAME ── */
         .minigame-section {
             background: linear-gradient(180deg, #0d1f35 0%, #0a1a2c 50%, #060e1a 100%);
             position: relative;
@@ -1006,7 +933,6 @@
             font-family: var(--font-mono);
         }
 
-        /* ── CANNON SHOT MINI GAME ── */
         .cannonshot-section {
             background: linear-gradient(180deg, #060e1a 0%, #0b1727 40%, #0d1f35 100%);
             position: relative;
@@ -1114,17 +1040,7 @@
             color: var(--text-muted);
             text-align: center;
         }
-        @media (max-width: 600px) {
-            .cannon-controls {
-                flex-direction: column;
-                align-items: center;
-            }
-            .cannon-slider {
-                width: 200px;
-            }
-        }
 
-        /* ── TESTIMONIALS / STUDIO VALUES ── */
         .values-section {
             background: linear-gradient(180deg, #060e1a 0%, #0a1a2e 60%, #0d1f35 100%);
             position: relative;
@@ -1169,7 +1085,6 @@
             line-height: 1.6;
         }
 
-        /* ── CONTACT ── */
         .contact-section {
             background: linear-gradient(180deg, #0d1f35 0%, #060e1a 100%);
             position: relative;
@@ -1266,16 +1181,10 @@
             animation: submitPulse 0.6s ease-out;
         }
         @keyframes submitPulse {
-            0%,
-            100% {
-                transform: scale(1);
-            }
-            50% {
-                transform: scale(1.04);
-            }
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.04); }
         }
 
-        /* ── FOOTER ── */
         .footer {
             text-align: center;
             padding: 4rem 2rem 3rem;
@@ -1343,7 +1252,6 @@
             letter-spacing: 0.05em;
         }
 
-        /* ── SCROLL REVEAL ── */
         .reveal {
             opacity: 0;
             transform: translateY(50px);
@@ -1353,17 +1261,10 @@
             opacity: 1;
             transform: translateY(0);
         }
-        .reveal-delay-1 {
-            transition-delay: 0.15s;
-        }
-        .reveal-delay-2 {
-            transition-delay: 0.3s;
-        }
-        .reveal-delay-3 {
-            transition-delay: 0.45s;
-        }
+        .reveal-delay-1 { transition-delay: 0.15s; }
+        .reveal-delay-2 { transition-delay: 0.3s; }
+        .reveal-delay-3 { transition-delay: 0.45s; }
 
-        /* ── BACK TO TOP ── */
         .back-to-top {
             position: fixed;
             bottom: 30px;
@@ -1402,27 +1303,200 @@
             stroke-width: 2.5;
         }
 
-        /* ── RESPONSIVE ── */
+        /* ── FARM LIFE SECTION STYLES ── */
+        .farmlife-section {
+            background: linear-gradient(180deg, #0a1a2c 0%, #0d1f35 30%, #0a1728 60%, #060e1a 100%);
+            position: relative;
+        }
+        .farm-game-outer-wrapper {
+            max-width: 850px;
+            margin: 0 auto;
+            position: relative;
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: 0 0 80px rgba(0, 180, 140, 0.2), 0 20px 60px rgba(0, 0, 0, 0.55);
+            border: 1px solid rgba(0, 200, 160, 0.18);
+            transition: all var(--transition-smooth);
+            background: #0d1a28;
+        }
+        .farm-game-outer-wrapper:hover {
+            box-shadow: 0 0 100px rgba(0, 210, 170, 0.3), 0 24px 70px rgba(0, 0, 0, 0.6);
+            border-color: rgba(0, 220, 180, 0.3);
+        }
+        .farm-game-canvas-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 800 / 500;
+            max-height: 70vh;
+        }
+        #farmGameCanvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+            background: #1a3a2a;
+            cursor: pointer;
+            image-rendering: auto;
+        }
+        .farm-ui-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            pointer-events: none;
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 16px;
+            z-index: 6;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .farm-ui-pill {
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border-radius: 20px;
+            padding: 6px 14px;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+        }
+        .farm-ui-pill.coins { color: #ffd580; }
+        .farm-ui-pill.day { color: #b8f0e8; }
+        .farm-mobile-controls {
+            display: none;
+            position: absolute;
+            bottom: 12px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 7;
+            pointer-events: all;
+            gap: 8px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .farm-mobile-btn {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            color: #fff;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+            transition: all 0.15s;
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+        }
+        .farm-mobile-btn:active {
+            background: rgba(0, 200, 160, 0.4);
+            border-color: rgba(0, 240, 200, 0.7);
+            transform: scale(0.9);
+            box-shadow: 0 0 20px rgba(0, 200, 160, 0.5);
+        }
+        .farm-mobile-btn.action-btn {
+            width: 56px;
+            height: 56px;
+            background: rgba(240, 150, 0, 0.4);
+            border-color: rgba(255, 180, 60, 0.5);
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+        .farm-mobile-btn.action-btn:active {
+            background: rgba(255, 160, 0, 0.6);
+            border-color: rgba(255, 200, 80, 0.8);
+            box-shadow: 0 0 30px rgba(255, 150, 0, 0.6);
+        }
+        .farm-controls-hint {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            margin-top: 0.8rem;
+            letter-spacing: 0.04em;
+            font-family: var(--font-mono);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+        }
+        .farm-mute-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 6px 14px;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: #ccc;
+            cursor: pointer;
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            letter-spacing: 0.04em;
+            transition: all var(--transition-fast);
+            pointer-events: all;
+        }
+        .farm-mute-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.3);
+            color: #fff;
+        }
+        .farm-mute-btn.muted {
+            color: #ff6b6b;
+            border-color: rgba(255, 100, 100, 0.4);
+        }
+
+        @media (max-width: 768px) {
+            .farm-game-canvas-wrapper {
+                aspect-ratio: 800 / 500;
+                max-height: 55vh;
+            }
+            .farm-mobile-controls {
+                display: flex;
+            }
+            .farm-ui-pill {
+                font-size: 0.7rem;
+                padding: 4px 10px;
+            }
+            .farm-controls-hint {
+                font-size: 0.7rem;
+                gap: 0.6rem;
+            }
+        }
+        @media (max-width: 480px) {
+            .farm-game-canvas-wrapper {
+                max-height: 48vh;
+            }
+            .farm-mobile-btn {
+                width: 38px;
+                height: 38px;
+                font-size: 1rem;
+            }
+            .farm-mobile-btn.action-btn {
+                width: 48px;
+                height: 48px;
+                font-size: 0.9rem;
+            }
+        }
+
         @media (max-width: 1024px) {
-            .about-grid {
-                gap: 2.5rem;
-            }
-            .about-glow-orb {
-                width: 240px;
-                height: 240px;
-            }
-            .about-glow-orb::after {
-                font-size: 4rem;
-            }
-            .game-card-inner {
-                padding: 2rem;
-            }
-            .game-card-title {
-                font-size: 2.2rem;
-            }
-            .section {
-                padding: 4rem 1.5rem;
-            }
+            .about-grid { gap: 2.5rem; }
+            .about-glow-orb { width: 240px; height: 240px; }
+            .about-glow-orb::after { font-size: 4rem; }
+            .game-card-inner { padding: 2rem; }
+            .game-card-title { font-size: 2.2rem; }
+            .section { padding: 4rem 1.5rem; }
         }
         @media (max-width: 768px) {
             .nav-links {
@@ -1440,96 +1514,41 @@
                 transition: right 0.45s cubic-bezier(0.4, 0, 0.2, 1);
                 border-left: 1px solid rgba(255, 255, 255, 0.06);
             }
-            .nav-links.open {
-                right: 0;
-            }
-            .nav-hamburger {
-                display: flex;
-            }
-            .about-grid {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-            .about-visual {
-                order: -1;
-            }
-            .about-glow-orb {
-                width: 180px;
-                height: 180px;
-            }
-            .about-glow-orb::after {
-                font-size: 3rem;
-            }
-            .about-stats {
-                grid-template-columns: 1fr 1fr;
-                gap: 0.7rem;
-            }
-            .game-highlights {
-                grid-template-columns: 1fr;
-            }
-            .game-card-inner {
-                padding: 1.5rem;
-            }
-            .game-card-title {
-                font-size: 1.8rem;
-            }
-            .hero-studio-name {
-                font-size: 2.4rem;
-            }
-            .hero-cta-group {
-                flex-direction: column;
-                align-items: center;
-            }
-            .contact-form {
-                padding: 1.8rem;
-            }
-            .section {
-                padding: 3rem 1rem;
-            }
-            .features-grid {
-                grid-template-columns: 1fr;
-            }
-            .values-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-            .loading-logo {
-                font-size: 2rem;
-            }
-            .back-to-top {
-                bottom: 20px;
-                right: 20px;
-                width: 38px;
-                height: 38px;
-            }
+            .nav-links.open { right: 0; }
+            .nav-hamburger { display: flex; }
+            .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+            .about-visual { order: -1; }
+            .about-glow-orb { width: 180px; height: 180px; }
+            .about-glow-orb::after { font-size: 3rem; }
+            .about-stats { grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+            .game-highlights { grid-template-columns: 1fr; }
+            .game-card-inner { padding: 1.5rem; }
+            .game-card-title { font-size: 1.8rem; }
+            .hero-studio-name { font-size: 2.4rem; }
+            .hero-cta-group { flex-direction: column; align-items: center; }
+            .contact-form { padding: 1.8rem; }
+            .section { padding: 3rem 1rem; }
+            .features-grid { grid-template-columns: 1fr; }
+            .values-grid { grid-template-columns: 1fr 1fr; }
+            .loading-logo { font-size: 2rem; }
+            .back-to-top { bottom: 20px; right: 20px; width: 38px; height: 38px; }
         }
         @media (max-width: 480px) {
-            .values-grid {
-                grid-template-columns: 1fr;
-            }
-            .about-stats {
-                grid-template-columns: 1fr;
-            }
-            .nav {
-                padding: 0 1.2rem;
-            }
-            .hero-studio-name {
-                font-size: 1.9rem;
-            }
-            .hero-tagline {
-                font-size: 0.9rem;
-            }
-            .section-title {
-                font-size: 1.7rem;
-            }
-            .game-card-title {
-                font-size: 1.5rem;
-            }
+            .values-grid { grid-template-columns: 1fr; }
+            .about-stats { grid-template-columns: 1fr; }
+            .nav { padding: 0 1.2rem; }
+            .hero-studio-name { font-size: 1.9rem; }
+            .hero-tagline { font-size: 0.9rem; }
+            .section-title { font-size: 1.7rem; }
+            .game-card-title { font-size: 1.5rem; }
+        }
+        @media (min-width: 769px) {
+            .farm-mobile-controls { display: none !important; }
         }
     </style>
 </head>
 <body>
 
-    <!-- ── LOADING SCREEN ── -->
     <div class="loading-screen" id="loadingScreen">
         <div class="loading-particles" id="loadingParticles"></div>
         <div class="loading-logo">Aquantis Studio</div>
@@ -1539,10 +1558,8 @@
         <div class="loading-subtitle">Summoning the tides...</div>
     </div>
 
-    <!-- ── CURSOR TRAIL ── -->
     <div class="cursor-trail" id="cursorTrail"></div>
 
-    <!-- ── NAVIGATION ── -->
     <nav class="nav" id="navbar">
         <div class="nav-logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">Aquantis</div>
         <ul class="nav-links" id="navLinks">
@@ -1552,6 +1569,7 @@
             <li><a href="#games" data-nav>Games</a></li>
             <li><a href="#cannonshot" data-nav>Cannon Shot</a></li>
             <li><a href="#minigame" data-nav>Sky Harvest</a></li>
+            <li><a href="#farmlife" data-nav>Farm Life</a></li>
             <li><a href="#contact" data-nav>Contact</a></li>
         </ul>
         <div class="nav-hamburger" id="navHamburger">
@@ -1559,7 +1577,6 @@
         </div>
     </nav>
 
-    <!-- ── HERO ── -->
     <section class="hero" id="home">
         <canvas class="hero-canvas-bg" id="heroParticleCanvas"></canvas>
         <div class="hero-vignette"></div>
@@ -1582,7 +1599,6 @@
         </div>
     </section>
 
-    <!-- ── ABOUT ── -->
     <section class="section about-section reveal" id="about">
         <div class="section-header">
             <span class="section-badge">⚓ Our Story</span>
@@ -1625,7 +1641,6 @@
         </div>
     </section>
 
-    <!-- ── FEATURES / SERVICES ── -->
     <section class="section features-section reveal" id="features">
         <div class="section-header">
             <span class="section-badge">🔮 What We Do</span>
@@ -1667,7 +1682,6 @@
         </div>
     </section>
 
-    <!-- ── GAME SHOWCASE ── -->
     <section class="section games-section reveal" id="games">
         <div class="section-header">
             <span class="section-badge">🗺️ Featured Title</span>
@@ -1707,7 +1721,6 @@
         </div>
     </section>
 
-    <!-- ── STUDIO VALUES ── -->
     <section class="section values-section reveal" id="values">
         <div class="section-header">
             <span class="section-badge">💎 Our Values</span>
@@ -1734,7 +1747,6 @@
         </div>
     </section>
 
-    <!-- ── CANNON SHOT MINI GAME ── -->
     <section class="section cannonshot-section reveal" id="cannonshot">
         <div class="section-header">
             <span class="section-badge">🏴‍☠️ Play Now</span>
@@ -1762,7 +1774,6 @@
         </div>
     </section>
 
-    <!-- ── MINI GAME ── -->
     <section class="section minigame-section reveal" id="minigame">
         <div class="section-header">
             <span class="section-badge">🎮 Play Now</span>
@@ -1776,7 +1787,40 @@
         <p class="minigame-controls-hint">🕹️ Arrow Keys / A,D &nbsp;|&nbsp; 🖱️ Mouse Movement &nbsp;|&nbsp; 📱 Touch Support</p>
     </section>
 
-    <!-- ── CONTACT ── -->
+    <!-- ── FARM LIFE MINI GAME SECTION ── -->
+    <section class="section farmlife-section reveal" id="farmlife">
+        <div class="section-header">
+            <span class="section-badge">🌾 Cozy Farming</span>
+            <h2 class="section-title">Sea & Soil: Farm Life</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">A cozy farming experience by the ocean. Plant, water, harvest, and sell your crops!</p>
+        </div>
+        <div class="farm-game-outer-wrapper" id="farmGameOuterWrapper">
+            <div class="farm-game-canvas-wrapper">
+                <canvas id="farmGameCanvas" width="800" height="500"></canvas>
+                <div class="farm-ui-overlay" id="farmUiOverlay">
+                    <span class="farm-ui-pill day" id="farmDayPill">☀️ Day 1</span>
+                    <span class="farm-ui-pill coins" id="farmCoinsPill">🪙 50 coins</span>
+                    <span class="farm-ui-pill" id="farmSeedsPill">🌱 Seeds: 4</span>
+                    <span class="farm-ui-pill" id="farmHarvestPill">🧺 Harvest: 0</span>
+                </div>
+                <div class="farm-mobile-controls" id="farmMobileControls">
+                    <button class="farm-mobile-btn" data-dir="up">▲</button>
+                    <div style="display:flex;gap:8px;">
+                        <button class="farm-mobile-btn" data-dir="left">◀</button>
+                        <button class="farm-mobile-btn action-btn" id="farmMobileAction">🖐️</button>
+                        <button class="farm-mobile-btn" data-dir="right">▶</button>
+                    </div>
+                    <button class="farm-mobile-btn" data-dir="down">▼</button>
+                </div>
+            </div>
+        </div>
+        <p class="farm-controls-hint">
+            🕹️ WASD / Arrow Keys to move &nbsp;|&nbsp; 🅴 Key to interact &nbsp;|&nbsp; 📱 Touch buttons on mobile
+            <button class="farm-mute-btn" id="farmMuteBtn" title="Toggle Sound">🔊 Sound On</button>
+        </p>
+    </section>
+
     <section class="section contact-section reveal" id="contact">
         <div class="section-header">
             <span class="section-badge">📬 Say Hello</span>
@@ -1795,7 +1839,6 @@
         </form>
     </section>
 
-    <!-- ── FOOTER ── -->
     <footer class="footer">
         <div class="footer-top">
             <div class="footer-logo">Aquantis Studio</div>
@@ -1816,7 +1859,6 @@
         </div>
     </footer>
 
-    <!-- ── BACK TO TOP ── -->
     <div class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
         <svg viewBox="0 0 24 24">
             <polyline points="18 15 12 9 6 15"></polyline>
@@ -1825,11 +1867,8 @@
 
     <script>
         (function() {
-            // ── LOADING SCREEN ──
             const loadingScreen = document.getElementById('loadingScreen');
             const loadingParticles = document.getElementById('loadingParticles');
-
-            // Generate loading particles
             for (let i = 0; i < 25; i++) {
                 const particle = document.createElement('div');
                 particle.classList.add('loading-particle');
@@ -1841,15 +1880,12 @@
                 particle.style.height = particle.style.width;
                 loadingParticles.appendChild(particle);
             }
-
-            // Hide loading screen after animation completes
             window.addEventListener('load', () => {
                 setTimeout(() => {
                     loadingScreen.classList.add('hidden');
                     document.body.style.overflow = '';
                 }, 2300);
             });
-            // Fallback: hide after 3 seconds even if load event hasn't fired
             setTimeout(() => {
                 if (!loadingScreen.classList.contains('hidden')) {
                     loadingScreen.classList.add('hidden');
@@ -1858,7 +1894,6 @@
             }, 3200);
             document.body.style.overflow = 'hidden';
 
-            // ── CURSOR TRAIL ──
             const cursorTrail = document.getElementById('cursorTrail');
             let mouseX = 0,
                 mouseY = 0;
@@ -1866,7 +1901,6 @@
                 trailY = 0;
             let isMouseMoving = false;
             let mouseTimeout;
-
             document.addEventListener('mousemove', (e) => {
                 mouseX = e.clientX;
                 mouseY = e.clientY;
@@ -1897,7 +1931,6 @@
             }
             animateCursorTrail();
 
-            // ── BACK TO TOP ──
             const backToTop = document.getElementById('backToTop');
             window.addEventListener('scroll', () => {
                 if (window.scrollY > 500) {
@@ -1907,16 +1940,12 @@
                 }
             });
 
-            // ── NAVIGATION ──
             const navbar = document.getElementById('navbar');
             const navLinks = document.getElementById('navLinks');
             const navHamburger = document.getElementById('navHamburger');
             const allNavLinks = document.querySelectorAll('[data-nav]');
-
             window.addEventListener('scroll', () => {
                 navbar.classList.toggle('scrolled', window.scrollY > 50);
-
-                // Active link highlighting
                 const sections = document.querySelectorAll('section[id]');
                 let currentSection = '';
                 sections.forEach(section => {
@@ -1933,12 +1962,10 @@
                     }
                 });
             });
-
             navHamburger.addEventListener('click', () => {
                 navHamburger.classList.toggle('active');
                 navLinks.classList.toggle('open');
             });
-
             allNavLinks.forEach(link => {
                 link.addEventListener('click', (e) => {
                     e.preventDefault();
@@ -1951,14 +1978,12 @@
                     navHamburger.classList.remove('active');
                 });
             });
-
             document.querySelector('.nav-logo').addEventListener('click', () => {
                 window.scrollTo({ top: 0, behavior: 'smooth' });
                 navLinks.classList.remove('open');
                 navHamburger.classList.remove('active');
             });
 
-            // ── SCROLL REVEAL ──
             const revealEls = document.querySelectorAll('.reveal');
             const revealObserver = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
@@ -1970,7 +1995,6 @@
             }, { threshold: 0.12, rootMargin: '0px 0px -70px 0px' });
             revealEls.forEach(el => revealObserver.observe(el));
 
-            // ── HERO PARTICLE CANVAS ──
             const heroCanvas = document.getElementById('heroParticleCanvas');
             const heroCtx = heroCanvas.getContext('2d');
             let heroParticles = [];
@@ -2019,7 +2043,6 @@
                     ctx.shadowBlur = 0;
                 }
             }
-
             for (let i = 0; i < 90; i++) {
                 const p = new HeroParticle();
                 p.y = Math.random() * heroCanvas.height;
@@ -2036,10 +2059,8 @@
             }
             animateHeroParticles();
 
-            // ── 3D CARD HOVER ──
             const gameCard = document.getElementById('gameCard');
             const gameCardInner = document.getElementById('gameCardInner');
-
             gameCard.addEventListener('mousemove', (e) => {
                 const rect = gameCard.getBoundingClientRect();
                 const x = e.clientX - rect.left;
@@ -2063,7 +2084,6 @@
                 }, 700);
             });
 
-            // ── CONTACT FORM ──
             const contactForm = document.getElementById('contactForm');
             const btnSubmit = document.getElementById('btnSubmit');
             contactForm.addEventListener('submit', (e) => {
@@ -2077,7 +2097,6 @@
                 }, 2600);
             });
 
-            // ── PARALLAX ON SCROLL ──
             const heroWaves = document.querySelector('.hero-waves');
             window.addEventListener('scroll', () => {
                 const scrollY = window.scrollY;
@@ -2095,10 +2114,8 @@
             const H = 450;
             gameCanvas.width = W;
             gameCanvas.height = H;
-
             const HIGH_SCORE_KEY = 'aquantis_skyharvest_highscore';
             let highScore = parseInt(localStorage.getItem(HIGH_SCORE_KEY)) || 0;
-
             const STATE = { START: 'start', PLAYING: 'playing', GAMEOVER: 'gameover' };
             let gameState = STATE.START;
             let score = 0;
@@ -2115,7 +2132,6 @@
             let animationId = null;
             let particles = [];
             let shakeAmount = 0;
-
             const vegTypes = [
                 { name: 'carrot', color: '#ff6d3a', color2: '#ff8c5a', shape: 'long', points: 12, size: 16 },
                 { name: 'tomato', color: '#e53935', color2: '#ff5252', shape: 'round', points: 10, size: 17 },
@@ -2218,21 +2234,18 @@
                 frameCount++;
                 if (shakeAmount > 0.1) shakeAmount *= 0.88;
                 else shakeAmount = 0;
-
                 spawnTimer++;
                 if (spawnTimer >= spawnInterval) {
                     spawnTimer = 0;
                     spawnVegetable();
                     spawnTimer -= Math.floor(Math.random() * 8);
                 }
-
                 for (let i = vegetables.length - 1; i >= 0; i--) {
                     const v = vegetables[i];
                     v.y += v.speed;
                     v.rotation += v.rotSpeed;
                     v.wobble += v.wobbleSpeed;
                     v.x += Math.sin(v.wobble) * 0.4;
-
                     const vegBottom = v.y + v.size;
                     const vegLeft = v.x - v.size;
                     const vegRight = v.x + v.size;
@@ -2240,7 +2253,6 @@
                     const basketRight = basketX + basketW / 2;
                     const basketTop = basketY - basketH / 2;
                     const basketBottom = basketY + basketH / 2;
-
                     if (
                         vegBottom >= basketTop &&
                         vegBottom <= basketBottom + 8 &&
@@ -2252,13 +2264,11 @@
                         vegetables.splice(i, 1);
                         continue;
                     }
-
                     if (v.y > H - 10) {
                         gameOver();
                         vegetables.splice(i, 1);
                     }
                 }
-
                 particles.forEach(p => {
                     p.x += p.vx;
                     p.y += p.vy;
@@ -2275,7 +2285,6 @@
                 grad.addColorStop(1, '#1a3550');
                 ctx.fillStyle = grad;
                 ctx.fillRect(0, 0, W, H);
-
                 ctx.fillStyle = '#fff';
                 const starSeed = 42;
                 for (let i = 0; i < 50; i++) {
@@ -2289,7 +2298,6 @@
                     ctx.fill();
                 }
                 ctx.globalAlpha = 1;
-
                 const moonX = W * 0.78;
                 const moonY = H * 0.18;
                 ctx.fillStyle = '#ffe8c0';
@@ -2299,14 +2307,12 @@
                 ctx.arc(moonX, moonY, 35, 0, Math.PI * 2);
                 ctx.fill();
                 ctx.shadowBlur = 0;
-
                 const groundGrad = ctx.createLinearGradient(0, H - 25, 0, H);
                 groundGrad.addColorStop(0, '#1a3a28');
                 groundGrad.addColorStop(0.5, '#0f2a18');
                 groundGrad.addColorStop(1, '#061a0c');
                 ctx.fillStyle = groundGrad;
                 ctx.fillRect(0, H - 25, W, 25);
-
                 ctx.strokeStyle = '#2d5a3a';
                 ctx.lineWidth = 1.5;
                 for (let i = 0; i < 20; i++) {
@@ -2328,7 +2334,6 @@
                 const sx = shakeAmount * (Math.random() - 0.5) * 2;
                 const sy = shakeAmount * (Math.random() - 0.5) * 2;
                 ctx.translate(sx, sy);
-
                 const basketGrad = ctx.createLinearGradient(0, y - h / 2, 0, y + h / 2);
                 basketGrad.addColorStop(0, '#c89460');
                 basketGrad.addColorStop(0.5, '#a07240');
@@ -2346,7 +2351,6 @@
                 ctx.strokeStyle = '#4a2810';
                 ctx.lineWidth = 2;
                 ctx.stroke();
-
                 ctx.fillStyle = '#d4a870';
                 ctx.beginPath();
                 ctx.ellipse(x, y - bh, bw + 4, 8, 0, Math.PI, Math.PI * 2);
@@ -2354,7 +2358,6 @@
                 ctx.strokeStyle = '#5a3820';
                 ctx.lineWidth = 2;
                 ctx.stroke();
-
                 ctx.strokeStyle = 'rgba(0,0,0,0.2)';
                 ctx.lineWidth = 1;
                 for (let i = 0; i < 4; i++) {
@@ -2364,12 +2367,10 @@
                     ctx.lineTo(x + bw - 8, ly);
                     ctx.stroke();
                 }
-
                 ctx.fillStyle = 'rgba(255,200,140,0.15)';
                 ctx.beginPath();
                 ctx.ellipse(x, y + bh + 4, bw * 0.8, 6, 0, 0, Math.PI * 2);
                 ctx.fill();
-
                 ctx.restore();
             }
 
@@ -2378,10 +2379,8 @@
                 ctx.translate(v.x, v.y);
                 ctx.rotate(v.rotation);
                 const s = v.size;
-
                 ctx.shadowBlur = 8;
                 ctx.shadowColor = v.color2;
-
                 if (v.shape === 'round') {
                     const grad = ctx.createRadialGradient(-s * 0.2, -s * 0.3, s * 0.1, 0, 0, s);
                     grad.addColorStop(0, v.color2);
@@ -2446,7 +2445,6 @@
                 ctx.fillStyle = '#b8dde0';
                 ctx.fillText('Catch the falling vegetables!', W / 2, H * 0.38);
                 ctx.fillText('Use Arrow Keys or move Mouse', W / 2, H * 0.44);
-
                 const btnX = W / 2;
                 const btnY = H * 0.6;
                 const btnW = 180;
@@ -2465,14 +2463,7 @@
                 ctx.font = 'bold 1.2rem "Segoe UI", sans-serif';
                 ctx.fillText('▶  START', btnX, btnY + 5);
                 ctx.textAlign = 'start';
-
-                gameCanvas._startBtn = {
-                    x: btnX - btnW / 2,
-                    y: btnY - btnH / 2,
-                    w: btnW,
-                    h: btnH
-                };
-
+                gameCanvas._startBtn = { x: btnX - btnW / 2, y: btnY - btnH / 2, w: btnW, h: btnH };
                 const demoVegs = [
                     { x: W * 0.2, y: H * 0.68, type: vegTypes[0], rot: frameCount * 0.03 },
                     { x: W * 0.5, y: H * 0.73, type: vegTypes[1], rot: -frameCount * 0.025 },
@@ -2488,7 +2479,6 @@
                 drawSkyBackground(ctx);
                 ctx.fillStyle = 'rgba(0,0,0,0.55)';
                 ctx.fillRect(0, 0, W, H);
-
                 ctx.fillStyle = '#ff6b6b';
                 ctx.font = 'bold 2.2rem Georgia, "Times New Roman", serif';
                 ctx.textAlign = 'center';
@@ -2496,14 +2486,12 @@
                 ctx.shadowColor = 'rgba(255,100,100,0.6)';
                 ctx.fillText('Game Over!', W / 2, H * 0.25);
                 ctx.shadowBlur = 0;
-
                 ctx.fillStyle = '#fff';
                 ctx.font = '1.3rem "Segoe UI", sans-serif';
                 ctx.fillText(`Score: ${score}`, W / 2, H * 0.38);
                 ctx.fillStyle = '#ffd580';
                 ctx.font = '1rem "Segoe UI", sans-serif';
                 ctx.fillText(`🏆 High Score: ${highScore}`, W / 2, H * 0.47);
-
                 const btnX = W / 2;
                 const btnY = H * 0.62;
                 const btnW = 180;
@@ -2522,13 +2510,7 @@
                 ctx.font = 'bold 1.2rem "Segoe UI", sans-serif';
                 ctx.fillText('🔄  RESTART', btnX, btnY + 5);
                 ctx.textAlign = 'start';
-
-                gameCanvas._restartBtn = {
-                    x: btnX - btnW / 2,
-                    y: btnY - btnH / 2,
-                    w: btnW,
-                    h: btnH
-                };
+                gameCanvas._restartBtn = { x: btnX - btnW / 2, y: btnY - btnH / 2, w: btnW, h: btnH };
             }
 
             function drawHUD(ctx) {
@@ -2547,7 +2529,6 @@
                 const ctx = gameCtx;
                 ctx.clearRect(0, 0, W, H);
                 ctx.save();
-
                 if (gameState === STATE.START) {
                     drawStartScreen(ctx);
                 } else if (gameState === STATE.PLAYING) {
@@ -2571,19 +2552,14 @@
                 render();
                 animationId = requestAnimationFrame(gameLoop);
             }
-
             const keys = {};
             window.addEventListener('keydown', (e) => {
                 keys[e.key] = true;
                 if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') e.preventDefault();
             });
-            window.addEventListener('keyup', (e) => {
-                keys[e.key] = false;
-            });
-
+            window.addEventListener('keyup', (e) => { keys[e.key] = false; });
             let mouseOnCanvas = false;
             let mouseCanvasX = W / 2;
-
             gameCanvas.addEventListener('mousemove', (e) => {
                 const rect = gameCanvas.getBoundingClientRect();
                 const scaleX = W / rect.width;
@@ -2593,31 +2569,22 @@
                     basketX = Math.max(basketW / 2, Math.min(W - basketW / 2, mouseCanvasX));
                 }
             });
-            gameCanvas.addEventListener('mouseleave', () => {
-                mouseOnCanvas = false;
-            });
-
+            gameCanvas.addEventListener('mouseleave', () => { mouseOnCanvas = false; });
             gameCanvas.addEventListener('click', (e) => {
                 const rect = gameCanvas.getBoundingClientRect();
                 const scaleX = W / rect.width;
                 const scaleY = H / rect.height;
                 const cx = (e.clientX - rect.left) * scaleX;
                 const cy = (e.clientY - rect.top) * scaleY;
-
                 if (gameState === STATE.START && gameCanvas._startBtn) {
                     const b = gameCanvas._startBtn;
-                    if (cx >= b.x && cx <= b.x + b.w && cy >= b.y && cy <= b.y + b.h) {
-                        resetGame();
-                    }
+                    if (cx >= b.x && cx <= b.x + b.w && cy >= b.y && cy <= b.y + b.h) resetGame();
                 }
                 if (gameState === STATE.GAMEOVER && gameCanvas._restartBtn) {
                     const b = gameCanvas._restartBtn;
-                    if (cx >= b.x && cx <= b.x + b.w && cy >= b.y && cy <= b.y + b.h) {
-                        resetGame();
-                    }
+                    if (cx >= b.x && cx <= b.x + b.w && cy >= b.y && cy <= b.y + b.h) resetGame();
                 }
             });
-
             gameCanvas.addEventListener('touchmove', (e) => {
                 e.preventDefault();
                 const rect = gameCanvas.getBoundingClientRect();
@@ -2627,7 +2594,6 @@
                     basketX = Math.max(basketW / 2, Math.min(W - basketW / 2, tx));
                 }
             }, { passive: false });
-
             gameCanvas.addEventListener('touchstart', (e) => {
                 e.preventDefault();
                 const rect = gameCanvas.getBoundingClientRect();
@@ -2637,40 +2603,29 @@
                 const cy = (e.touches[0].clientY - rect.top) * scaleY;
                 if (gameState === STATE.START && gameCanvas._startBtn) {
                     const b = gameCanvas._startBtn;
-                    if (cx >= b.x && cx <= b.x + b.w && cy >= b.y && cy <= b.y + b.h) {
-                        resetGame();
-                    }
+                    if (cx >= b.x && cx <= b.x + b.w && cy >= b.y && cy <= b.y + b.h) resetGame();
                 }
                 if (gameState === STATE.GAMEOVER && gameCanvas._restartBtn) {
                     const b = gameCanvas._restartBtn;
-                    if (cx >= b.x && cx <= b.x + b.w && cy >= b.y && cy <= b.y + b.h) {
-                        resetGame();
-                    }
+                    if (cx >= b.x && cx <= b.x + b.w && cy >= b.y && cy <= b.y + b.h) resetGame();
                 }
                 if (gameState === STATE.PLAYING) {
                     basketX = Math.max(basketW / 2, Math.min(W - basketW / 2, cx));
                 }
             }, { passive: false });
-
             const MOVE_SPEED = 7;
 
             function processKeyboardInput() {
                 if (gameState !== STATE.PLAYING) return;
-                if (keys['ArrowLeft'] || keys['a'] || keys['A']) {
-                    basketX -= MOVE_SPEED;
-                }
-                if (keys['ArrowRight'] || keys['d'] || keys['D']) {
-                    basketX += MOVE_SPEED;
-                }
+                if (keys['ArrowLeft'] || keys['a'] || keys['A']) basketX -= MOVE_SPEED;
+                if (keys['ArrowRight'] || keys['d'] || keys['D']) basketX += MOVE_SPEED;
                 basketX = Math.max(basketW / 2, Math.min(W - basketW / 2, basketX));
             }
-
             const originalUpdateGame = updateGame;
             updateGame = function() {
                 processKeyboardInput();
                 originalUpdateGame();
             };
-
             gameLoop();
 
             // ══════════════════════════════════════
@@ -2682,32 +2637,27 @@
                 CH = 500;
             cannonCanvas.width = CW;
             cannonCanvas.height = CH;
-
             const GRAVITY = 0.35;
             const CANNON_X = 90,
                 CANNON_Y = CH - 120;
             let cannonAngle = 45 * Math.PI / 180;
             let cannonPower = 75;
-
-            let gameRunning = false;
-            let gameOverFlag = false;
+            let gameRunningCS = false;
+            let gameOverFlagCS = false;
             let scoreCS = 0;
-            let timeLeft = 60;
+            let timeLeftCS = 60;
             let cannonball = null;
-            let targets = [];
-            let explosions = [];
+            let targetsCS = [];
+            let explosionsCS = [];
             let frameCountCS = 0;
-            let timerInterval = null;
-
-            // UI elements
+            let timerIntervalCS = null;
             const angleSlider = document.getElementById('angleSlider');
             const powerSlider = document.getElementById('powerSlider');
             const angleValue = document.getElementById('angleValue');
             const powerValue = document.getElementById('powerValue');
             const btnFire = document.getElementById('btnFire');
-            const btnRestart = document.getElementById('btnRestart');
-            const gameStatus = document.getElementById('gameStatus');
-
+            const btnRestartCS = document.getElementById('btnRestart');
+            const gameStatusCS = document.getElementById('gameStatus');
             angleSlider.addEventListener('input', () => {
                 cannonAngle = parseInt(angleSlider.value) * Math.PI / 180;
                 angleValue.textContent = angleSlider.value + '°';
@@ -2717,7 +2667,7 @@
                 powerValue.textContent = cannonPower;
             });
 
-            function spawnTarget() {
+            function spawnTargetCS() {
                 return {
                     x: CW - 60 - Math.random() * 300,
                     y: Math.random() * (CH - 200) + 80,
@@ -2729,55 +2679,45 @@
             }
 
             function resetCannonGame() {
-                if (timerInterval) clearInterval(timerInterval);
+                if (timerIntervalCS) clearInterval(timerIntervalCS);
                 scoreCS = 0;
-                timeLeft = 60;
+                timeLeftCS = 60;
                 cannonball = null;
-                targets = [];
-                explosions = [];
-                gameRunning = true;
-                gameOverFlag = false;
-                for (let i = 0; i < 4; i++) targets.push(spawnTarget());
+                targetsCS = [];
+                explosionsCS = [];
+                gameRunningCS = true;
+                gameOverFlagCS = false;
+                for (let i = 0; i < 4; i++) targetsCS.push(spawnTargetCS());
                 btnFire.style.display = 'inline-block';
-                btnRestart.style.display = 'none';
-                gameStatus.textContent = 'Fire the cannon! 60 seconds remaining.';
-                startTimer();
+                btnRestartCS.style.display = 'none';
+                gameStatusCS.textContent = 'Fire the cannon! 60 seconds remaining.';
+                startTimerCS();
             }
 
-            function startTimer() {
-                if (timerInterval) clearInterval(timerInterval);
-                timerInterval = setInterval(() => {
-                    if (!gameRunning) return;
-                    timeLeft--;
-                    gameStatus.textContent = `Time: ${timeLeft}s | Score: ${scoreCS}`;
-                    if (timeLeft <= 0) {
-                        endGame();
-                    }
+            function startTimerCS() {
+                if (timerIntervalCS) clearInterval(timerIntervalCS);
+                timerIntervalCS = setInterval(() => {
+                    if (!gameRunningCS) return;
+                    timeLeftCS--;
+                    gameStatusCS.textContent = `Time: ${timeLeftCS}s | Score: ${scoreCS}`;
+                    if (timeLeftCS <= 0) endGameCS();
                 }, 1000);
             }
 
-            function endGame() {
-                gameRunning = false;
-                gameOverFlag = true;
-                if (timerInterval) clearInterval(timerInterval);
+            function endGameCS() {
+                gameRunningCS = false;
+                gameOverFlagCS = true;
+                if (timerIntervalCS) clearInterval(timerIntervalCS);
                 btnFire.style.display = 'none';
-                btnRestart.style.display = 'inline-block';
-                gameStatus.textContent = `Game Over! Final Score: ${scoreCS}. Press Restart to play again.`;
+                btnRestartCS.style.display = 'inline-block';
+                gameStatusCS.textContent = `Game Over! Final Score: ${scoreCS}. Press Restart to play again.`;
             }
 
             function fireCannonball() {
-                if (!gameRunning || cannonball) return;
+                if (!gameRunningCS || cannonball) return;
                 const vx = Math.cos(cannonAngle) * cannonPower * 0.12;
                 const vy = -Math.sin(cannonAngle) * cannonPower * 0.12;
-                cannonball = {
-                    x: CANNON_X,
-                    y: CANNON_Y - 25,
-                    vx: vx,
-                    vy: vy,
-                    radius: 6,
-                    active: true
-                };
-                // play cannon sound effect using Web Audio API (simple beep)
+                cannonball = { x: CANNON_X, y: CANNON_Y - 25, vx: vx, vy: vy, radius: 6, active: true };
                 try {
                     const audioCtx = new(window.AudioContext || window.webkitAudioContext)();
                     const oscillator = audioCtx.createOscillator();
@@ -2790,34 +2730,23 @@
                     gainNode.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.4);
                     oscillator.start(audioCtx.currentTime);
                     oscillator.stop(audioCtx.currentTime + 0.4);
-                } catch (e) { /* ignore */ }
+                } catch (e) {}
             }
 
-            function checkCollisions() {
+            function checkCollisionsCS() {
                 if (!cannonball || !cannonball.active) return;
-                for (let i = targets.length - 1; i >= 0; i--) {
-                    const t = targets[i];
+                for (let i = targetsCS.length - 1; i >= 0; i--) {
+                    const t = targetsCS[i];
                     const dx = cannonball.x - t.x;
                     const dy = cannonball.y - t.y;
                     const dist = Math.sqrt(dx * dx + dy * dy);
                     if (dist < t.radius + cannonball.radius) {
-                        // Hit!
                         scoreCS += 10;
-                        explosions.push({
-                            x: t.x,
-                            y: t.y,
-                            radius: t.radius,
-                            life: 1,
-                            color: t.color
-                        });
+                        explosionsCS.push({ x: t.x, y: t.y, radius: t.radius, life: 1, color: t.color });
                         cannonball.active = false;
                         cannonball = null;
-                        targets.splice(i, 1);
-                        // spawn new target after a short delay
-                        setTimeout(() => {
-                            if (gameRunning) targets.push(spawnTarget());
-                        }, 500);
-                        // hit sound
+                        targetsCS.splice(i, 1);
+                        setTimeout(() => { if (gameRunningCS) targetsCS.push(spawnTargetCS()); }, 500);
                         try {
                             const audioCtx2 = new(window.AudioContext || window.webkitAudioContext)();
                             const osc2 = audioCtx2.createOscillator();
@@ -2831,50 +2760,34 @@
                             gain2.gain.exponentialRampToValueAtTime(0.001, audioCtx2.currentTime + 0.3);
                             osc2.start(audioCtx2.currentTime);
                             osc2.stop(audioCtx2.currentTime + 0.3);
-                        } catch (e) { /* ignore */ }
+                        } catch (e) {}
                         break;
                     }
                 }
             }
 
             function updateCannonGame() {
-                if (!gameRunning) return;
+                if (!gameRunningCS) return;
                 frameCountCS++;
-
-                // Update cannonball
                 if (cannonball && cannonball.active) {
                     cannonball.vy += GRAVITY;
                     cannonball.x += cannonball.vx;
                     cannonball.y += cannonball.vy;
-                    // Remove if out of bounds
-                    if (cannonball.y > CH + 50 || cannonball.x > CW + 50 || cannonball.x < -50) {
-                        cannonball = null;
-                    } else {
-                        checkCollisions();
-                    }
+                    if (cannonball.y > CH + 50 || cannonball.x > CW + 50 || cannonball.x < -50) cannonball = null;
+                    else checkCollisionsCS();
                 }
-
-                // Update targets movement
-                targets.forEach(t => {
-                    t.y += t.vy;
-                    if (t.y < 50 || t.y > CH - 80) t.vy *= -1;
-                });
-
-                // Update explosions
-                explosions.forEach(e => e.life -= 0.02);
-                explosions = explosions.filter(e => e.life > 0);
+                targetsCS.forEach(t => { t.y += t.vy; if (t.y < 50 || t.y > CH - 80) t.vy *= -1; });
+                explosionsCS.forEach(e => e.life -= 0.02);
+                explosionsCS = explosionsCS.filter(e => e.life > 0);
             }
 
-            function drawOceanBackground(ctx) {
-                // Sky gradient
+            function drawOceanBackgroundCS(ctx) {
                 const skyGrad = ctx.createLinearGradient(0, 0, 0, CH);
                 skyGrad.addColorStop(0, '#0b1a2a');
                 skyGrad.addColorStop(0.7, '#132538');
                 skyGrad.addColorStop(1, '#1a3550');
                 ctx.fillStyle = skyGrad;
                 ctx.fillRect(0, 0, CW, CH);
-
-                // Stars
                 ctx.fillStyle = '#fff';
                 for (let i = 0; i < 60; i++) {
                     const sx = (i * 137) % CW;
@@ -2886,8 +2799,6 @@
                     ctx.fill();
                 }
                 ctx.globalAlpha = 1;
-
-                // Ocean waves
                 ctx.fillStyle = 'rgba(0,40,70,0.4)';
                 ctx.beginPath();
                 for (let x = 0; x <= CW; x += 20) {
@@ -2898,8 +2809,6 @@
                 ctx.lineTo(0, CH);
                 ctx.closePath();
                 ctx.fill();
-
-                // Dark wave layer
                 ctx.fillStyle = 'rgba(0,20,40,0.6)';
                 ctx.beginPath();
                 for (let x = 0; x <= CW; x += 20) {
@@ -2915,14 +2824,12 @@
             function drawCannon(ctx) {
                 ctx.save();
                 ctx.translate(CANNON_X, CANNON_Y);
-                // Base
                 ctx.fillStyle = '#5a3a1a';
                 ctx.fillRect(-30, 0, 60, 30);
                 ctx.fillStyle = '#8b5a2b';
                 ctx.beginPath();
                 ctx.arc(0, 15, 25, 0, Math.PI);
                 ctx.fill();
-                // Wheel
                 ctx.fillStyle = '#2a1a0a';
                 ctx.beginPath();
                 ctx.arc(0, 30, 22, 0, Math.PI * 2);
@@ -2930,7 +2837,6 @@
                 ctx.strokeStyle = '#b87333';
                 ctx.lineWidth = 3;
                 ctx.stroke();
-                // Cannon barrel
                 ctx.save();
                 ctx.rotate(-cannonAngle);
                 ctx.fillStyle = '#3a2a1a';
@@ -2948,11 +2854,10 @@
                 ctx.restore();
             }
 
-            function drawTargets(ctx) {
-                targets.forEach(t => {
+            function drawTargetsCS(ctx) {
+                targetsCS.forEach(t => {
                     ctx.save();
                     ctx.translate(t.x, t.y);
-                    // Ship body
                     ctx.fillStyle = '#4a2a1a';
                     ctx.beginPath();
                     ctx.moveTo(-t.radius, 0);
@@ -2961,7 +2866,6 @@
                     ctx.lineTo(t.radius, 0);
                     ctx.closePath();
                     ctx.fill();
-                    // Sail
                     ctx.fillStyle = '#f0e6d2';
                     ctx.beginPath();
                     ctx.moveTo(0, -t.radius * 0.6);
@@ -2972,7 +2876,6 @@
                     ctx.strokeStyle = '#8b5a2b';
                     ctx.lineWidth = 1.5;
                     ctx.stroke();
-                    // Flag
                     ctx.fillStyle = '#c00';
                     ctx.beginPath();
                     ctx.moveTo(0, -t.radius * 0.6);
@@ -2995,8 +2898,8 @@
                 ctx.shadowBlur = 0;
             }
 
-            function drawExplosions(ctx) {
-                explosions.forEach(e => {
+            function drawExplosionsCS(ctx) {
+                explosionsCS.forEach(e => {
                     const alpha = e.life;
                     ctx.fillStyle = `rgba(255,${Math.floor(200*alpha)},0,${alpha})`;
                     ctx.shadowBlur = 20;
@@ -3013,14 +2916,14 @@
                 ctx.font = 'bold 18px "Space Grotesk", monospace';
                 ctx.textAlign = 'left';
                 ctx.fillText(`💣 Score: ${scoreCS}`, 15, 35);
-                ctx.fillText(`⏳ Time: ${timeLeft}s`, CW - 160, 35);
+                ctx.fillText(`⏳ Time: ${timeLeftCS}s`, CW - 160, 35);
                 ctx.textAlign = 'start';
             }
 
             function drawCannonStartScreen(ctx) {
-                drawOceanBackground(ctx);
+                drawOceanBackgroundCS(ctx);
                 drawCannon(ctx);
-                drawTargets(ctx);
+                drawTargetsCS(ctx);
                 ctx.fillStyle = 'rgba(0,0,0,0.5)';
                 ctx.fillRect(0, 0, CW, CH);
                 ctx.fillStyle = '#fff';
@@ -3035,17 +2938,14 @@
             function renderCannon() {
                 const ctx = cannonCtx;
                 ctx.clearRect(0, 0, CW, CH);
-                if (!gameRunning && !gameOverFlag) {
-                    drawCannonStartScreen(ctx);
-                    return;
-                }
-                drawOceanBackground(ctx);
-                drawTargets(ctx);
+                if (!gameRunningCS && !gameOverFlagCS) { drawCannonStartScreen(ctx); return; }
+                drawOceanBackgroundCS(ctx);
+                drawTargetsCS(ctx);
                 drawCannon(ctx);
                 drawCannonball(ctx);
-                drawExplosions(ctx);
+                drawExplosionsCS(ctx);
                 drawCannonHUD(ctx);
-                if (!gameRunning && gameOverFlag) {
+                if (!gameRunningCS && gameOverFlagCS) {
                     ctx.fillStyle = 'rgba(0,0,0,0.6)';
                     ctx.fillRect(0, 0, CW, CH);
                     ctx.fillStyle = '#fff';
@@ -3063,27 +2963,503 @@
                 renderCannon();
                 requestAnimationFrame(cannonGameLoop);
             }
-
-            // Initialize targets for start screen
-            targets = [spawnTarget(), spawnTarget(), spawnTarget(), spawnTarget()];
+            targetsCS = [spawnTargetCS(), spawnTargetCS(), spawnTargetCS(), spawnTargetCS()];
             cannonGameLoop();
-
             btnFire.addEventListener('click', () => {
-                if (!gameRunning) {
-                    resetCannonGame();
-                    return;
-                }
+                if (!gameRunningCS) { resetCannonGame(); return; }
                 fireCannonball();
             });
-            btnRestart.addEventListener('click', resetCannonGame);
+            btnRestartCS.addEventListener('click', resetCannonGame);
 
-            console.log(
-                `%c🌊 Aquantis Studio %c| %cCannon Shot Ready %c| High Score: ${highScore}`,
-                'color:#00f0d1;font-size:1.2em;',
-                '',
-                'color:#ffd580;',
-                'color:#aaa;'
-            );
+            // ══════════════════════════════════════
+            // 🌾 SEA & SOIL: FARM LIFE MINI GAME
+            // ══════════════════════════════════════
+            const farmCanvas = document.getElementById('farmGameCanvas');
+            const farmCtx = farmCanvas.getContext('2d');
+            const FW = 800,
+                FH = 500;
+            farmCanvas.width = FW;
+            farmCanvas.height = FH;
+
+            let audioCtx = null;
+            let farmMuted = false;
+            const farmMuteBtn = document.getElementById('farmMuteBtn');
+
+            function getAudioCtx() {
+                if (!audioCtx) {
+                    try { audioCtx = new(window.AudioContext || window.webkitAudioContext)(); } catch (e) { return null; }
+                }
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+                return audioCtx;
+            }
+
+            function playBeep(freq, type, duration, vol = 0.12, freqEnd = null) {
+                if (farmMuted) return;
+                const ctx = getAudioCtx();
+                if (!ctx) return;
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.type = type || 'sine';
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.frequency.setValueAtTime(freq, ctx.currentTime);
+                if (freqEnd) osc.frequency.exponentialRampToValueAtTime(freqEnd, ctx.currentTime + duration);
+                gain.gain.setValueAtTime(vol, ctx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+                osc.start(ctx.currentTime);
+                osc.stop(ctx.currentTime + duration);
+            }
+
+            function playWaterSound() { playBeep(600, 'sine', 0.15, 0.08, 200); playBeep(300, 'triangle', 0.2, 0.1, 100); }
+            function playHarvestSound() { playBeep(800, 'sine', 0.08, 0.1, 400); playBeep(1000, 'sine', 0.06, 0.08, 500); }
+            function playCoinSound() { playBeep(1200, 'square', 0.05, 0.06, 1400); playBeep(1600, 'square', 0.04, 0.04, 1800); }
+            function playPlantSound() { playBeep(200, 'triangle', 0.15, 0.08, 300); }
+            function playHoeSound() { playBeep(100, 'sawtooth', 0.08, 0.1, 60); }
+            function playSleepSound() { playBeep(180, 'sine', 0.5, 0.1, 80); playBeep(140, 'sine', 1.0, 0.1, 50); }
+
+            farmMuteBtn.addEventListener('click', () => {
+                farmMuted = !farmMuted;
+                farmMuteBtn.textContent = farmMuted ? '🔇 Sound Off' : '🔊 Sound On';
+                farmMuteBtn.classList.toggle('muted', farmMuted);
+            });
+
+            const CROP_STATE = { EMPTY: 0, HOED: 1, SEEDED: 2, SPROUT: 3, GROWING: 4, READY: 5 };
+            const FARM_COLS = 4;
+            const FARM_ROWS = 3;
+            const SLOT_W = 48;
+            const SLOT_H = 40;
+            const FARM_GRID_X = 280;
+            const FARM_GRID_Y = 228;
+            const PLAYER_SPEED = 2.8;
+            const PLAYER_SIZE = 14;
+
+            let farmFrame = 0;
+            let farmDay = 1;
+            let farmCoins = 50;
+            let farmSeeds = 4;
+            let farmHarvested = 0;
+            let playerX = 110;
+            let playerY = 310;
+            let playerDir = 0;
+            let playerMoving = false;
+            let farmCrops = [];
+            let farmParticles = [];
+            let farmDayTransition = 0;
+            let farmTransitionAlpha = 0;
+            let farmInteractionPrompt = '';
+            let farmInteractionPromptTimer = 0;
+            let farmSleepCooldown = 0;
+
+            for (let c = 0; c < FARM_COLS; c++) {
+                farmCrops[c] = [];
+                for (let r = 0; r < FARM_ROWS; r++) {
+                    farmCrops[c][r] = { state: CROP_STATE.EMPTY, wateredToday: false, growthDays: 0 };
+                }
+            }
+            farmCrops[0][0].state = CROP_STATE.HOED;
+            farmCrops[1][0].state = CROP_STATE.HOED;
+            farmCrops[0][1].state = CROP_STATE.HOED;
+
+            const farmKeys = {};
+            let farmEPressed = false;
+            let farmEPreviouslyPressed = false;
+
+            function getPlayerRect() {
+                return { x: playerX - PLAYER_SIZE, y: playerY - PLAYER_SIZE, w: PLAYER_SIZE * 2, h: PLAYER_SIZE * 2 };
+            }
+
+            function rectsOverlap(a, b) {
+                return !(a.x + a.w < b.x || a.x > b.x + b.w || a.y + a.h < b.y || a.y > b.y + b.h);
+            }
+
+            function getSleepZone() { return { x: 100, y: 200, w: 45, h: 60 }; }
+            function getShippingBinZone() { return { x: 620, y: 300, w: 120, h: 75 }; }
+            function getSeedShopZone() { return { x: 195, y: 148, w: 65, h: 40 }; }
+            function getWaterWellZone() { return { x: 295, y: 148, w: 50, h: 40 }; }
+
+            function getCropSlotBounds(col, row) {
+                const sx = FARM_GRID_X + col * (SLOT_W + 8) + 4;
+                const sy = FARM_GRID_Y + row * (SLOT_H + 8) + 4;
+                return { x: sx - 6, y: sy - 6, w: SLOT_W + 12, h: SLOT_H + 12, col, row };
+            }
+
+            function getNearbyCropSlot() {
+                const pr = getPlayerRect();
+                let best = null;
+                let bestDist = 50;
+                for (let c = 0; c < FARM_COLS; c++) {
+                    for (let r = 0; r < FARM_ROWS; r++) {
+                        const sb = getCropSlotBounds(c, r);
+                        const cx = sb.x + sb.w / 2;
+                        const cy = sb.y + sb.h / 2;
+                        const px = playerX;
+                        const py = playerY;
+                        const dist = Math.sqrt((cx - px) ** 2 + (cy - py) ** 2);
+                        if (dist < bestDist) {
+                            bestDist = dist;
+                            best = sb;
+                        }
+                    }
+                }
+                return best;
+            }
+
+            function spawnFarmParticles(x, y, count, color, spread = 2) {
+                for (let i = 0; i < count; i++) {
+                    farmParticles.push({
+                        x, y,
+                        vx: (Math.random() - 0.5) * spread,
+                        vy: -Math.random() * spread * 2 - 1,
+                        life: 1,
+                        decay: 0.02 + Math.random() * 0.04,
+                        size: 1.5 + Math.random() * 3,
+                        color
+                    });
+                }
+            }
+
+            function startSleepTransition() {
+                if (farmSleepCooldown > 0) return;
+                farmSleepCooldown = 15;
+                farmDayTransition = 1;
+                farmTransitionAlpha = 0;
+                playSleepSound();
+            }
+
+            function advanceDay() {
+                farmDay++;
+                for (let c = 0; c < FARM_COLS; c++) {
+                    for (let r = 0; r < FARM_ROWS; r++) {
+                        const crop = farmCrops[c][r];
+                        if (crop.state >= CROP_STATE.SEEDED && crop.state < CROP_STATE.READY) {
+                            if (crop.wateredToday) {
+                                crop.growthDays++;
+                                if (crop.growthDays >= 1 && crop.state === CROP_STATE.SEEDED) crop.state = CROP_STATE.SPROUT;
+                                else if (crop.growthDays >= 2 && crop.state === CROP_STATE.SPROUT) crop.state = CROP_STATE.GROWING;
+                                else if (crop.growthDays >= 3 && crop.state === CROP_STATE.GROWING) crop.state = CROP_STATE.READY;
+                            }
+                        }
+                        crop.wateredToday = false;
+                    }
+                }
+                farmDayTransition = -1;
+                farmTransitionAlpha = 1;
+                playerX = 110;
+                playerY = 310;
+                updateFarmUI();
+            }
+
+            function updateFarmUI() {
+                document.getElementById('farmDayPill').textContent = `☀️ Day ${farmDay}`;
+                document.getElementById('farmCoinsPill').textContent = `🪙 ${farmCoins} coins`;
+                document.getElementById('farmSeedsPill').textContent = `🌱 Seeds: ${farmSeeds}`;
+                document.getElementById('farmHarvestPill').textContent = `🧺 Harvest: ${farmHarvested}`;
+            }
+
+            function handleInteraction() {
+                const pr = getPlayerRect();
+                if (rectsOverlap(pr, getSleepZone())) {
+                    startSleepTransition();
+                    farmInteractionPrompt = '';
+                    return;
+                }
+                if (rectsOverlap(pr, getShippingBinZone())) {
+                    if (farmHarvested > 0) {
+                        const earnings = farmHarvested * 22;
+                        farmCoins += earnings;
+                        farmHarvested = 0;
+                        spawnFarmParticles(680, 335, 20, '#ffd580', 4);
+                        playCoinSound();
+                        updateFarmUI();
+                        farmInteractionPrompt = `+${earnings} coins!`;
+                        farmInteractionPromptTimer = 90;
+                    } else {
+                        farmInteractionPrompt = 'Nothing to sell!';
+                        farmInteractionPromptTimer = 60;
+                    }
+                    return;
+                }
+                if (rectsOverlap(pr, getSeedShopZone())) {
+                    if (farmCoins >= 5) {
+                        farmCoins -= 5;
+                        farmSeeds++;
+                        spawnFarmParticles(225, 165, 8, '#a0e8c0', 2);
+                        playCoinSound();
+                        updateFarmUI();
+                        farmInteractionPrompt = 'Bought 1 seed! (5 coins)';
+                        farmInteractionPromptTimer = 80;
+                    } else {
+                        farmInteractionPrompt = 'Not enough coins!';
+                        farmInteractionPromptTimer = 60;
+                    }
+                    return;
+                }
+                if (rectsOverlap(pr, getWaterWellZone())) {
+                    farmInteractionPrompt = 'The well is refreshing...';
+                    farmInteractionPromptTimer = 50;
+                    playWaterSound();
+                    return;
+                }
+                const slot = getNearbyCropSlot();
+                if (slot) {
+                    const crop = farmCrops[slot.col][slot.row];
+                    if (crop.state === CROP_STATE.EMPTY) {
+                        crop.state = CROP_STATE.HOED;
+                        spawnFarmParticles(slot.x + slot.w / 2, slot.y + slot.h / 2, 7, '#8b6914', 3);
+                        playHoeSound();
+                        farmInteractionPrompt = 'Hoed the soil!';
+                        farmInteractionPromptTimer = 50;
+                    } else if (crop.state === CROP_STATE.HOED && farmSeeds > 0) {
+                        crop.state = CROP_STATE.SEEDED;
+                        crop.growthDays = 0;
+                        crop.wateredToday = false;
+                        farmSeeds--;
+                        spawnFarmParticles(slot.x + slot.w / 2, slot.y + slot.h / 2, 6, '#6b8e23', 2);
+                        playPlantSound();
+                        updateFarmUI();
+                        farmInteractionPrompt = 'Seed planted!';
+                        farmInteractionPromptTimer = 50;
+                    } else if (crop.state === CROP_STATE.HOED && farmSeeds <= 0) {
+                        farmInteractionPrompt = 'No seeds! Buy at the shop.';
+                        farmInteractionPromptTimer = 70;
+                    } else if (crop.state >= CROP_STATE.SEEDED && crop.state < CROP_STATE.READY && !crop.wateredToday) {
+                        crop.wateredToday = true;
+                        spawnFarmParticles(slot.x + slot.w / 2, slot.y + slot.h / 2, 10, '#6dcff6', 2);
+                        playWaterSound();
+                        farmInteractionPrompt = 'Watered!';
+                        farmInteractionPromptTimer = 45;
+                    } else if (crop.state >= CROP_STATE.SEEDED && crop.state < CROP_STATE.READY && crop.wateredToday) {
+                        farmInteractionPrompt = 'Already watered today.';
+                        farmInteractionPromptTimer = 50;
+                    } else if (crop.state === CROP_STATE.READY) {
+                        crop.state = CROP_STATE.EMPTY;
+                        crop.growthDays = 0;
+                        crop.wateredToday = false;
+                        farmHarvested++;
+                        spawnFarmParticles(slot.x + slot.w / 2, slot.y + slot.h / 2, 15, '#ffd700', 4);
+                        playHarvestSound();
+                        updateFarmUI();
+                        farmInteractionPrompt = 'Harvested! 🧺';
+                        farmInteractionPromptTimer = 55;
+                    }
+                }
+            }
+
+            function updateFarmGame() {
+                farmFrame++;
+                if (farmSleepCooldown > 0) farmSleepCooldown--;
+                if (farmInteractionPromptTimer > 0) {
+                    farmInteractionPromptTimer--;
+                    if (farmInteractionPromptTimer <= 0) farmInteractionPrompt = '';
+                }
+                if (farmDayTransition > 0) {
+                    farmTransitionAlpha += 0.025;
+                    if (farmTransitionAlpha >= 1) {
+                        farmTransitionAlpha = 1;
+                        farmDayTransition = 0;
+                        advanceDay();
+                    }
+                    return;
+                }
+                if (farmDayTransition < 0) {
+                    farmTransitionAlpha -= 0.025;
+                    if (farmTransitionAlpha <= 0) {
+                        farmTransitionAlpha = 0;
+                        farmDayTransition = 0;
+                    }
+                    return;
+                }
+                let mx = 0, my = 0;
+                if (farmKeys['ArrowLeft'] || farmKeys['a'] || farmKeys['A'] || farmKeys['left']) mx -= 1;
+                if (farmKeys['ArrowRight'] || farmKeys['d'] || farmKeys['D'] || farmKeys['right']) mx += 1;
+                if (farmKeys['ArrowUp'] || farmKeys['w'] || farmKeys['W'] || farmKeys['up']) my -= 1;
+                if (farmKeys['ArrowDown'] || farmKeys['s'] || farmKeys['S'] || farmKeys['down']) my += 1;
+                if (mx !== 0 || my !== 0) {
+                    const len = Math.sqrt(mx * mx + my * my);
+                    mx /= len;
+                    my /= len;
+                    playerX += mx * PLAYER_SPEED;
+                    playerY += my * PLAYER_SPEED;
+                    playerMoving = true;
+                    if (Math.abs(mx) > Math.abs(my)) playerDir = mx > 0 ? 3 : 1;
+                    else playerDir = my > 0 ? 0 : 2;
+                } else {
+                    playerMoving = false;
+                }
+                const margin = PLAYER_SIZE;
+                playerX = Math.max(margin, Math.min(FW - margin, playerX));
+                playerY = Math.max(margin, Math.min(FH - margin, playerY));
+
+                // House collision with door passable
+                const houseRect = { x: 40, y: 140, w: 145, h: 145 };
+                const pr = getPlayerRect();
+                if (rectsOverlap(pr, houseRect)) {
+                    // Allow passing through door zone (center of door)
+                    const inDoorX = playerX > 95 && playerX < 130;
+                    const inDoorY = playerY > 200;
+                    if (!(inDoorX && inDoorY)) {
+                        const overlapLeft = (pr.x + pr.w) - houseRect.x;
+                        const overlapRight = (houseRect.x + houseRect.w) - pr.x;
+                        const overlapTop = (pr.y + pr.h) - houseRect.y;
+                        const overlapBottom = (houseRect.y + houseRect.h) - pr.y;
+                        const minOverlap = Math.min(overlapLeft, overlapRight, overlapTop, overlapBottom);
+                        if (minOverlap === overlapLeft) playerX = houseRect.x - PLAYER_SIZE;
+                        else if (minOverlap === overlapRight) playerX = houseRect.x + houseRect.w + PLAYER_SIZE;
+                        else if (minOverlap === overlapTop) playerY = houseRect.y - PLAYER_SIZE;
+                        else playerY = houseRect.y + houseRect.h + PLAYER_SIZE;
+                    }
+                }
+
+                const binRect = getShippingBinZone();
+                if (rectsOverlap(pr, binRect)) {
+                    const pr2 = getPlayerRect();
+                    const ol = (pr2.x + pr2.w) - binRect.x;
+                    const or_ = (binRect.x + binRect.w) - pr2.x;
+                    const ot = (pr2.y + pr2.h) - binRect.y;
+                    const ob = (binRect.y + binRect.h) - pr2.y;
+                    const mo = Math.min(ol, or_, ot, ob);
+                    if (mo === ol) playerX = binRect.x - PLAYER_SIZE;
+                    else if (mo === or_) playerX = binRect.x + binRect.w + PLAYER_SIZE;
+                    else if (mo === ot) playerY = binRect.y - PLAYER_SIZE;
+                    else playerY = binRect.y + binRect.h + PLAYER_SIZE;
+                }
+
+                if (farmEPressed && !farmEPreviouslyPressed && farmDayTransition === 0) {
+                    handleInteraction();
+                }
+                farmEPreviouslyPressed = farmEPressed;
+
+                farmParticles.forEach(p => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    p.life -= p.decay;
+                });
+                farmParticles = farmParticles.filter(p => p.life > 0);
+            }
+
+            function drawFarmSky(ctx) {
+                const nightMix = farmDayTransition > 0 ? farmTransitionAlpha : (farmDayTransition < 0 ? farmTransitionAlpha : 0);
+                const skyGrad = ctx.createLinearGradient(0, 0, 0, FH);
+                const r1 = Math.floor(30 + nightMix * 15), g1 = Math.floor(60 + nightMix * 20), b1 = Math.floor(100 - nightMix * 50);
+                const r2 = Math.floor(60 + nightMix * 10), g2 = Math.floor(100 + nightMix * 15), b2 = Math.floor(160 - nightMix * 80);
+                skyGrad.addColorStop(0, `rgb(${r1},${g1},${b1})`);
+                skyGrad.addColorStop(1, `rgb(${r2},${g2},${b2})`);
+                ctx.fillStyle = skyGrad;
+                ctx.fillRect(0, 0, FW, FH);
+                const sunAlpha = 1 - nightMix;
+                if (sunAlpha > 0.01) {
+                    ctx.fillStyle = `rgba(255,220,150,${sunAlpha})`;
+                    ctx.shadowBlur = 60; ctx.shadowColor = `rgba(255,200,100,${sunAlpha*0.7})`;
+                    ctx.beginPath(); ctx.arc(650, 70, 32, 0, Math.PI*2); ctx.fill();
+                    ctx.shadowBlur = 0;
+                }
+                if (nightMix > 0.1) {
+                    ctx.fillStyle = `rgba(220,230,255,${nightMix})`;
+                    ctx.shadowBlur = 40; ctx.shadowColor = `rgba(200,220,255,${nightMix*0.5})`;
+                    ctx.beginPath(); ctx.arc(680, 65, 22, 0, Math.PI*2); ctx.fill();
+                    ctx.shadowBlur = 0;
+                }
+                if (nightMix > 0.3) {
+                    ctx.fillStyle = '#fff';
+                    for (let i = 0; i < 30; i++) {
+                        const sx = (i * 173 + 50) % FW, sy = (i * 97 + 15) % (FH*0.55);
+                        const twinkle = Math.sin(farmFrame*0.04 + i)*0.4+0.6;
+                        ctx.globalAlpha = twinkle * nightMix * 0.8;
+                        ctx.beginPath(); ctx.arc(sx, sy, 0.8+twinkle*0.6, 0, Math.PI*2); ctx.fill();
+                    }
+                    ctx.globalAlpha = 1;
+                }
+            }
+
+            function drawOcean(ctx) {
+                const oceanH = 105;
+                const oceanGrad = ctx.createLinearGradient(0,0,0,oceanH);
+                oceanGrad.addColorStop(0, '#1a5a8a'); oceanGrad.addColorStop(0.5, '#1a6a9a'); oceanGrad.addColorStop(1, '#2a7aaa');
+                ctx.fillStyle = oceanGrad; ctx.fillRect(0,0,FW,oceanH);
+                ctx.fillStyle = 'rgba(255,255,255,0.15)';
+                for (let x = 0; x < FW; x += 18) {
+                    const wy = oceanH - 8 + Math.sin(x*0.03 + farmFrame*0.04)*6;
+                    ctx.beginPath(); ctx.arc(x, wy, 10+Math.sin(x*0.05+farmFrame*0.03)*4, 0, Math.PI); ctx.fill();
+                }
+                const shoreGrad = ctx.createLinearGradient(0, oceanH-8, 0, oceanH+20);
+                shoreGrad.addColorStop(0,'#c8b878'); shoreGrad.addColorStop(0.5,'#d4c890'); shoreGrad.addColorStop(1,'#8a7a50');
+                ctx.fillStyle = shoreGrad; ctx.fillRect(0, oceanH-6, FW, 26);
+                ctx.fillStyle = '#6b4a30'; ctx.fillRect(590,50,160,10);
+                ctx.fillRect(680,50,8,55); ctx.fillRect(660,50,8,55); ctx.fillRect(640,50,8,50);
+                ctx.strokeStyle = '#4a2a10'; ctx.lineWidth = 2; ctx.strokeRect(590,50,160,10);
+            }
+
+            function drawFarmhouse(ctx) {
+                const hx=40, hy=140, hw=145, hh=130;
+                const bodyGrad = ctx.createLinearGradient(0,hy,0,hy+hh);
+                bodyGrad.addColorStop(0,'#e8c880'); bodyGrad.addColorStop(0.6,'#c8a060'); bodyGrad.addColorStop(1,'#a07840');
+                ctx.fillStyle = bodyGrad; ctx.fillRect(hx,hy,hw,hh);
+                ctx.strokeStyle = '#6b4020'; ctx.lineWidth = 2; ctx.strokeRect(hx,hy,hw,hh);
+                ctx.fillStyle = '#8b3a20';
+                ctx.beginPath(); ctx.moveTo(hx-12,hy); ctx.lineTo(hx+hw/2, hy-55); ctx.lineTo(hx+hw+12,hy); ctx.closePath(); ctx.fill();
+                ctx.strokeStyle = '#5a2010'; ctx.lineWidth = 2; ctx.stroke();
+                ctx.strokeStyle = '#6b2a15'; ctx.lineWidth = 1;
+                for(let i=0;i<5;i++){ const lx = hx-8 + i*32; ctx.beginPath(); ctx.moveTo(lx,hy); ctx.lineTo(hx+hw/2, hy-55); ctx.stroke(); }
+                ctx.fillStyle = '#5a3820'; ctx.fillRect(hx+55, hy+60, 35, 60);
+                ctx.strokeStyle = '#3a1a08'; ctx.lineWidth = 2; ctx.strokeRect(hx+55, hy+60, 35, 60);
+                ctx.fillStyle = '#ffd580'; ctx.beginPath(); ctx.arc(hx+82, hy+90, 4, 0, Math.PI*2); ctx.fill();
+                ctx.fillStyle = '#b8ddf0'; ctx.fillRect(hx+15, hy+25, 30, 25);
+                ctx.strokeStyle = '#4a2810'; ctx.lineWidth = 2; ctx.strokeRect(hx+15, hy+25, 30, 25);
+                ctx.beginPath(); ctx.moveTo(hx+30, hy+25); ctx.lineTo(hx+30, hy+50); ctx.moveTo(hx+15, hy+37); ctx.lineTo(hx+45, hy+37); ctx.stroke();
+                ctx.fillStyle = '#7a5a3a'; ctx.fillRect(hx+100, hy-35, 18, 45);
+                ctx.strokeStyle = '#4a3018'; ctx.lineWidth = 1.5; ctx.strokeRect(hx+100, hy-35, 18, 45);
+                for(let i=0;i<3;i++){
+                    const sx = hx+109 + Math.sin(farmFrame*0.04 + i*2.1)*12;
+                    const sy = hy-38 - ((farmFrame*0.3 + i*25)%40);
+                    const alpha = 0.3 - ((farmFrame*0.3 + i*25)%40)/130;
+                    if(alpha>0){ ctx.fillStyle = `rgba(180,180,190,${alpha})`; ctx.beginPath(); ctx.arc(sx,sy,5+i*2,0,Math.PI*2); ctx.fill(); }
+                }
+            }
+
+            function drawFarmField(ctx) {
+                ctx.fillStyle = '#6b8a40'; ctx.fillRect(FARM_GRID_X-15, FARM_GRID_Y-15, FARM_COLS*(SLOT_W+8)+22, FARM_ROWS*(SLOT_H+8)+22);
+                ctx.strokeStyle = '#4a6020'; ctx.lineWidth = 3; ctx.strokeRect(FARM_GRID_X-15, FARM_GRID_Y-15, FARM_COLS*(SLOT_W+8)+22, FARM_ROWS*(SLOT_H+8)+22);
+                ctx.fillStyle = '#8b6b3a';
+                for(let c=0;c<=FARM_COLS;c++){const fx=FARM_GRID_X-15+c*(SLOT_W+8); ctx.fillRect(fx-3,FARM_GRID_Y-22,6,12); ctx.fillRect(fx-3,FARM_GRID_Y+FARM_ROWS*(SLOT_H+8)+2,6,12);}
+                for(let r=0;r<=FARM_ROWS;r++){const fy=FARM_GRID_Y-15+r*(SLOT_H+8); ctx.fillRect(FARM_GRID_X-22,fy-3,12,6); ctx.fillRect(FARM_GRID_X+FARM_COLS*(SLOT_W+8)+2,fy-3,12,6);}
+                for(let c=0;c<FARM_COLS;c++){
+                    for(let r=0;r<FARM_ROWS;r++){
+                        const sx=FARM_GRID_X+c*(SLOT_W+8), sy=FARM_GRID_Y+r*(SLOT_H+8);
+                        const crop = farmCrops[c][r];
+                        ctx.fillStyle = crop.state===CROP_STATE.EMPTY?'#7a9a40':(crop.state===CROP_STATE.HOED?'#5a3a1a':'#4a3010');
+                        ctx.fillRect(sx,sy,SLOT_W,SLOT_H);
+                        ctx.strokeStyle = 'rgba(0,0,0,0.25)'; ctx.lineWidth=1; ctx.strokeRect(sx,sy,SLOT_W,SLOT_H);
+                        if(crop.state===CROP_STATE.HOED){ctx.strokeStyle='rgba(0,0,0,0.3)'; ctx.lineWidth=1; for(let lx=sx+8;lx<sx+SLOT_W;lx+=10){ctx.beginPath();ctx.moveTo(lx,sy+4);ctx.lineTo(lx,sy+SLOT_H-4);ctx.stroke();}}
+                        if(crop.state===CROP_STATE.SEEDED){ctx.fillStyle='#8b9a40';ctx.beginPath();ctx.arc(sx+SLOT_W/2,sy+SLOT_H/2,4,0,Math.PI*2);ctx.fill();}
+                        else if(crop.state===CROP_STATE.SPROUT){ctx.fillStyle='#5a9a30';ctx.fillRect(sx+SLOT_W/2-3,sy+SLOT_H/2-6,6,12);ctx.fillStyle='#7ac040';ctx.beginPath();ctx.arc(sx+SLOT_W/2,sy+SLOT_H/2-6,5,0,Math.PI*2);ctx.fill();}
+                        else if(crop.state===CROP_STATE.GROWING){ctx.fillStyle='#4a8a20';ctx.fillRect(sx+SLOT_W/2-5,sy+SLOT_H/2-10,10,20);ctx.fillStyle='#6ab830';ctx.beginPath();ctx.arc(sx+SLOT_W/2,sy+SLOT_H/2-10,7,0,Math.PI*2);ctx.fill();ctx.fillStyle='#8ad040';ctx.beginPath();ctx.arc(sx+SLOT_W/2-4,sy+SLOT_H/2-13,4,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.arc(sx+SLOT_W/2+4,sy+SLOT_H/2-12,4,0,Math.PI*2);ctx.fill();}
+                        else if(crop.state===CROP_STATE.READY){ctx.fillStyle='#3a7018';ctx.fillRect(sx+SLOT_W/2-6,sy+SLOT_H/2-8,12,20);ctx.fillStyle='#ffb830';ctx.beginPath();ctx.arc(sx+SLOT_W/2,sy+SLOT_H/2-12,9,0,Math.PI*2);ctx.fill();ctx.fillStyle='#ffd060';ctx.beginPath();ctx.arc(sx+SLOT_W/2-2,sy+SLOT_H/2-14,4,0,Math.PI*2);ctx.fill();ctx.fillStyle='rgba(255,200,50,0.3)';ctx.beginPath();ctx.arc(sx+SLOT_W/2,sy+SLOT_H/2-10,14,0,Math.PI*2);ctx.fill();}
+                        if(crop.wateredToday && crop.state>=CROP_STATE.SEEDED && crop.state<CROP_STATE.READY){ctx.fillStyle='rgba(100,180,255,0.35)';ctx.fillRect(sx,sy,SLOT_W,SLOT_H);}
+                    }
+                }
+            }
+
+            function drawShippingBin(ctx){const bx=620,by=300,bw=120,bh=75;const binGrad=ctx.createLinearGradient(0,by,0,by+bh);binGrad.addColorStop(0,'#8b6b3a');binGrad.addColorStop(1,'#5a3a1a');ctx.fillStyle=binGrad;ctx.fillRect(bx,by,bw,bh);ctx.strokeStyle='#3a1a08';ctx.lineWidth=2;ctx.strokeRect(bx,by,bw,bh);ctx.fillStyle='#6b4a2a';ctx.fillRect(bx-5,by-10,bw+10,14);ctx.strokeStyle='#3a1a08';ctx.lineWidth=1.5;ctx.strokeRect(bx-5,by-10,bw+10,14);ctx.fillStyle='#ffd580';ctx.font='bold 11px "Space Grotesk", monospace';ctx.textAlign='center';ctx.fillText('SHIPPING',bx+bw/2,by+40);ctx.fillText('BIN',bx+bw/2,by+58);ctx.textAlign='start';ctx.fillStyle='#ffd580';ctx.beginPath();ctx.moveTo(bx+bw/2,by-20);ctx.lineTo(bx+bw/2-10,by-10);ctx.lineTo(bx+bw/2+10,by-10);ctx.closePath();ctx.fill();}
+            function drawSeedShop(ctx){const sx=195,sy=148,sw=65,sh=40;ctx.fillStyle='#c8a870';ctx.fillRect(sx,sy,sw,sh);ctx.strokeStyle='#6b4a20';ctx.lineWidth=2;ctx.strokeRect(sx,sy,sw,sh);ctx.fillStyle='#8b5a2b';ctx.fillRect(sx+10,sy-14,sw-20,16);ctx.fillStyle='#fff';ctx.font='bold 9px "Space Grotesk", monospace';ctx.textAlign='center';ctx.fillText('SEEDS',sx+sw/2,sy-1);ctx.textAlign='start';ctx.fillStyle='#d4a860';ctx.beginPath();ctx.arc(sx+sw/2,sy+18,10,0,Math.PI*2);ctx.fill();ctx.fillStyle='#8b6914';ctx.beginPath();ctx.arc(sx+sw/2-2,sy+15,3,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.arc(sx+sw/2+3,sy+17,2.5,0,Math.PI*2);ctx.fill();}
+            function drawWaterWell(ctx){const wx=295,wy=148,ww=50,wh=40;ctx.fillStyle='#9a8a6a';ctx.fillRect(wx,wy,ww,wh);ctx.strokeStyle='#5a4a2a';ctx.lineWidth=2;ctx.strokeRect(wx,wy,ww,wh);ctx.fillStyle='#7a3a1a';ctx.beginPath();ctx.moveTo(wx-5,wy);ctx.lineTo(wx+ww/2,wy-18);ctx.lineTo(wx+ww+5,wy);ctx.closePath();ctx.fill();ctx.fillStyle='rgba(100,180,220,0.4)';ctx.fillRect(wx+12,wy+15,ww-24,wh-20);ctx.fillStyle='#fff';ctx.font='8px "Space Grotesk", monospace';ctx.textAlign='center';ctx.fillText('WELL',wx+ww/2,wy+30);ctx.textAlign='start';}
+            function drawPlayer(ctx){ctx.save();ctx.translate(playerX,playerY);ctx.fillStyle='rgba(0,0,0,0.3)';ctx.beginPath();ctx.ellipse(0,PLAYER_SIZE-2,PLAYER_SIZE*0.7,4,0,0,Math.PI*2);ctx.fill();const bodyGrad=ctx.createLinearGradient(0,-PLAYER_SIZE,0,PLAYER_SIZE);bodyGrad.addColorStop(0,'#ffcc80');bodyGrad.addColorStop(0.5,'#f0a860');bodyGrad.addColorStop(1,'#c87830');ctx.fillStyle=bodyGrad;ctx.beginPath();ctx.arc(0,-2,PLAYER_SIZE,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#8b5a2b';ctx.lineWidth=1.5;ctx.stroke();ctx.fillStyle='#5a3820';ctx.beginPath();ctx.ellipse(0,-PLAYER_SIZE-2,PLAYER_SIZE+2,6,0,Math.PI,Math.PI*2);ctx.fill();ctx.fillRect(-PLAYER_SIZE-3,-PLAYER_SIZE-6,PLAYER_SIZE*2+6,8);const eyeOffX=playerDir===3?2:(playerDir===1?-2:0);const eyeOffY=playerDir===0?1:(playerDir===2?-1:0);ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(-5+eyeOffX,-5+eyeOffY,4,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.arc(5+eyeOffX,-5+eyeOffY,4,0,Math.PI*2);ctx.fill();ctx.fillStyle='#1a1a1a';ctx.beginPath();ctx.arc(-4+eyeOffX,-4+eyeOffY,2,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.arc(6+eyeOffX,-4+eyeOffY,2,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#5a3020';ctx.lineWidth=1;ctx.beginPath();ctx.arc(0,2,5,0.1,Math.PI-0.1);ctx.stroke();ctx.restore();}
+            function drawGrassAndDecor(ctx){ctx.fillStyle='#5a8a30';for(let i=0;i<40;i++){const gx=(i*89+30)%FW,gy=FH-30-((i*53)%60);if(gx>FARM_GRID_X-15&&gx<FARM_GRID_X+FARM_COLS*(SLOT_W+8)+22&&gy>FARM_GRID_Y-15&&gy<FARM_GRID_Y+FARM_ROWS*(SLOT_H+8)+22)continue;if(gx>40&&gx<185&&gy>140&&gy<270)continue;if(gx>590&&gx<750&&gy>290&&gy<380)continue;const sway=Math.sin(farmFrame*0.03+i)*3;ctx.beginPath();ctx.moveTo(gx,gy);ctx.quadraticCurveTo(gx-4+sway,gy-14,gx-2+sway,gy-18);ctx.strokeStyle='#4a7020';ctx.lineWidth=1.5;ctx.stroke();ctx.beginPath();ctx.moveTo(gx,gy);ctx.quadraticCurveTo(gx+3-sway,gy-12,gx+5-sway,gy-16);ctx.stroke();}for(let i=0;i<12;i++){const fx=(i*127+55)%FW,fy=FH-25-((i*71)%50);if(fx>40&&fx<190&&fy>140&&fy<275)continue;if(fx>590&&fx<750&&fy>290&&fy<380)continue;ctx.fillStyle=['#ff6b8a','#ffe870','#ff9070','#e870ff'][i%4];ctx.beginPath();ctx.arc(fx,fy,4,0,Math.PI*2);ctx.fill();}for(let i=0;i<3;i++){const bx=((farmFrame*0.4+i*200)%(FW+60))-30,by=30+Math.sin(farmFrame*0.02+i)*15;ctx.strokeStyle='#3a3a3a';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(bx-6,by);ctx.quadraticCurveTo(bx-3,by-5,bx,by);ctx.quadraticCurveTo(bx+3,by-5,bx+6,by);ctx.stroke();}}
+            function drawFarmHUD(ctx){if(farmInteractionPrompt&&farmInteractionPromptTimer>0){const alpha=Math.min(1,farmInteractionPromptTimer/30);ctx.fillStyle=`rgba(0,0,0,${0.55*alpha})`;const textW=ctx.measureText(farmInteractionPrompt).width+30;const tx=playerX,ty=playerY-PLAYER_SIZE-25;ctx.beginPath();ctx.roundRect(tx-textW/2,ty-12,textW,28,14);ctx.fill();ctx.fillStyle=`rgba(255,255,255,${alpha})`;ctx.font='bold 13px "Inter", sans-serif';ctx.textAlign='center';ctx.fillText(farmInteractionPrompt,tx,ty+5);ctx.textAlign='start';}const sleepZone=getSleepZone();if(rectsOverlap(getPlayerRect(),sleepZone)&&farmDayTransition===0){ctx.fillStyle='rgba(255,255,255,0.7)';ctx.font='bold 11px "Inter", sans-serif';ctx.textAlign='center';ctx.fillText('Press E to Sleep',sleepZone.x+sleepZone.w/2,sleepZone.y-8);ctx.textAlign='start';}const binZone=getShippingBinZone();if(rectsOverlap(getPlayerRect(),binZone)&&farmDayTransition===0&&farmHarvested>0){ctx.fillStyle='rgba(255,220,100,0.8)';ctx.font='bold 11px "Inter", sans-serif';ctx.textAlign='center';ctx.fillText('Press E to Sell',binZone.x+binZone.w/2,binZone.y-8);ctx.textAlign='start';}const shopZone=getSeedShopZone();if(rectsOverlap(getPlayerRect(),shopZone)&&farmDayTransition===0){ctx.fillStyle='rgba(200,255,200,0.7)';ctx.font='bold 10px "Inter", sans-serif';ctx.textAlign='center';ctx.fillText('Buy Seeds (5g)',shopZone.x+shopZone.w/2,shopZone.y-8);ctx.textAlign='start';}}
+            function drawFarmTransitionOverlay(ctx){if(farmDayTransition===0&&farmTransitionAlpha<=0)return;const alpha=farmTransitionAlpha;ctx.fillStyle=`rgba(0,0,0,${alpha})`;ctx.fillRect(0,0,FW,FH);if(alpha>0.5){ctx.fillStyle=`rgba(255,255,255,${(alpha-0.5)*2})`;ctx.font='bold 26px "Cinzel", serif';ctx.textAlign='center';ctx.fillText(farmDayTransition>0?'Sleeping...':`Day ${farmDay}`,FW/2,FH/2);ctx.textAlign='start';}}
+            function renderFarmGame(){const ctx=farmCtx;ctx.clearRect(0,0,FW,FH);drawFarmSky(ctx);drawOcean(ctx);drawFarmhouse(ctx);drawShippingBin(ctx);drawSeedShop(ctx);drawWaterWell(ctx);drawFarmField(ctx);drawGrassAndDecor(ctx);drawPlayer(ctx);farmParticles.forEach(p=>{ctx.fillStyle=p.color;ctx.globalAlpha=p.life;ctx.beginPath();ctx.arc(p.x,p.y,p.size,0,Math.PI*2);ctx.fill();});ctx.globalAlpha=1;drawFarmHUD(ctx);drawFarmTransitionOverlay(ctx);}
+            function farmGameLoop(){updateFarmGame();renderFarmGame();requestAnimationFrame(farmGameLoop);}
+            window.addEventListener('keydown',(e)=>{farmKeys[e.key]=true;if(e.key==='e'||e.key==='E'){farmEPressed=true;e.preventDefault();}if(e.key.startsWith('Arrow'))e.preventDefault();});
+            window.addEventListener('keyup',(e)=>{farmKeys[e.key]=false;if(e.key==='e'||e.key==='E')farmEPressed=false;});
+            const farmMobileControls=document.getElementById('farmMobileControls');
+            farmMobileControls.querySelectorAll('.farm-mobile-btn[data-dir]').forEach(btn=>{btn.addEventListener('pointerdown',(e)=>{e.preventDefault();farmKeys[btn.dataset.dir]=true;});btn.addEventListener('pointerup',(e)=>{e.preventDefault();farmKeys[btn.dataset.dir]=false;});btn.addEventListener('pointerleave',()=>{farmKeys[btn.dataset.dir]=false;});});
+            document.getElementById('farmMobileAction').addEventListener('pointerdown',(e)=>{e.preventDefault();farmEPressed=true;setTimeout(()=>{farmEPressed=false;},200);});
+            farmCanvas.addEventListener('touchmove',(e)=>{e.preventDefault();const rect=farmCanvas.getBoundingClientRect();const scaleX=FW/rect.width,scaleY=FH/rect.height;const tx=(e.touches[0].clientX-rect.left)*scaleX;const ty=(e.touches[0].clientY-rect.top)*scaleY;const dx=tx-playerX,dy=ty-playerY;const dist=Math.sqrt(dx*dx+dy*dy);if(dist>6){const nx=dx/dist,ny=dy/dist;playerX+=nx*PLAYER_SPEED*1.2;playerY+=ny*PLAYER_SPEED*1.2;playerMoving=true;if(Math.abs(nx)>Math.abs(ny))playerDir=nx>0?3:1;else playerDir=ny>0?0:2;}playerX=Math.max(PLAYER_SIZE,Math.min(FW-PLAYER_SIZE,playerX));playerY=Math.max(PLAYER_SIZE,Math.min(FH-PLAYER_SIZE,playerY));},{passive:false});
+            farmCanvas.addEventListener('touchend',(e)=>{e.preventDefault();if(farmDayTransition===0)handleInteraction();});
+            function updateMobileControlsVisibility(){farmMobileControls.style.display=window.innerWidth<=768?'flex':'none';}
+            updateMobileControlsVisibility();window.addEventListener('resize',updateMobileControlsVisibility);
+            updateFarmUI();farmGameLoop();
+
+            console.log(`%c🌊 Aquantis Studio %c| %c🌾 Farm Life Ready %c| High Score: ${highScore}`,'color:#00f0d1;font-size:1.2em;','','color:#ffd580;','color:#aaa;');
         })();
     </script>
 </body>
